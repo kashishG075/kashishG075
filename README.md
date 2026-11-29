@@ -5,8 +5,11 @@ A 2nd Year Computer Science Student passionate about building scalable applicati
 [![](https://komarev.com/ghpvc/?username=kashishG075&icon=1&color=0)](https://visitcount.itsvg.in)
 
 🌱 I’m currently learning Python and Full-Stack Web Development.
+
 💬 Always up for discussions about Software and Emerging technologies.  
+
 ⚡ Fun fact: Curious mind who loves exploring new technologies
+
 📫 Reach out to me at 1da25cs075@drait.edu.in
 
 
